@@ -1,0 +1,5 @@
+WHAT IS SOFTWARE ENGINEERING?
+
+	Software engineering is simply the study of applying basic engineering skills in solving problems revolving around coding and the like
+	
+	According to the Michigan University of Technology, Software engineering is a branch of both computer science and engineering focused on designing, developing, testing, and maintaining software applications.
